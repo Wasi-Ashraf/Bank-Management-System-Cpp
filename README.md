@@ -7,7 +7,7 @@ Bank Management System is a console-based application developed using C++. It si
 The project demonstrates practical implementation of C++ programming concepts through a banking system.
 
 ## Features                     
-                                               
+
 - Create New Bank Accounts
 - View Account Details      
 - Update Account Information
