@@ -9,7 +9,7 @@ The project demonstrates practical implementation of C++ programming concepts th
 ## Features
 
 - Create New Bank Accounts
-- View Account Details
+- View Account Details      
 - Update Account Information
 - Close Bank Accounts
 - Deposit Money
